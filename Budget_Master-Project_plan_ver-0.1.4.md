@@ -8,7 +8,7 @@ title: "Budget Master - Project Plan"
 | **Prepared by** | Shen Xinyan (S1), 662115561 |
 | **Project Advisor** | Asst. Prof. Pattama Longani (AD) |
 | **Date** | 18-12-2026 |
-| **Document Version** | 0.1.3 (draft for review) |
+| **Document Version** | 0.1.4 (draft for review) |
 
 | Version | Date | Change | Status |
 | --- | --- | --- | --- |
@@ -16,6 +16,7 @@ title: "Budget Master - Project Plan"
 | 0.1.1 | 18-12-2026 | Checked milestone dates and durations; clarified proposal differences, feature mapping and review status. | Draft |
 | 0.1.2 | 18-12-2026 | Improved Word document layout and table formatting; no scope or schedule change. | Draft |
 | 0.1.3 | 18-12-2026 | Restored the five-feature scope; included the monthly overview under budget feedback. | Draft |
+| 0.1.4 | 18-12-2026 | Recorded the weekly advisor meeting time. | Draft |
 
 # 1. Introduction
 
@@ -66,7 +67,7 @@ This is an individual development project; no S2 work is assigned.
 
 ## 3.2 Monitoring and Controlling
 
-S1 will review progress with AD at least every two weeks and at each phase boundary. Before a review, S1 will provide the current work product, completed and pending tasks, known defects and proposed changes. S1 will track tasks and defects in the project repository and record advisor feedback and decisions. Scope or schedule changes will be documented in the relevant work product and reflected in the traceability record and milestone table.
+S1 and AD hold a weekly project meeting every Tuesday from 11:15 to 12:00. They also review deliverables at each phase boundary. Before a review, S1 will provide the current work product, completed and pending tasks, known defects and proposed changes. S1 will track tasks and defects in the project repository and record advisor feedback and decisions. Scope or schedule changes will be documented in the relevant work product and reflected in the traceability record and milestone table.
 
 The project follows the **Waterfall model** required by the course guide: requirements, design, implementation, testing and delivery. S1 will seek AD acceptance of the SRS before baselining the SDD, of the SDD before baselining implementation, and of the test evidence before final delivery. A phase may contain internal checks, but its formal successor begins after the preceding phase's reviewed work product is accepted. If review requires rework, S1 will revise the work product and record the resulting schedule change.
 
@@ -80,7 +81,7 @@ Quality will be checked with requirement-to-test traceability and recorded expec
 
 ## 5.1 Naming Conventions
 
-Deliverable files use `[ProjectName]-[DeliverableName]_ver-[x.y.z].[Extension]`, for example `Budget_Master-Project_plan_ver-0.1.3.docx`. Version `0.1.0` denotes the first review draft; substantive revisions increase the middle number, small corrections increase the last number, and `1.0.0` denotes an accepted baseline. Each document records its version, date and substantive changes. The submitted file name and document history must agree.
+Deliverable files use `[ProjectName]-[DeliverableName]_ver-[x.y.z].[Extension]`, for example `Budget_Master-Project_plan_ver-0.1.4.docx`. Version `0.1.0` denotes the first review draft; substantive revisions increase the middle number, small corrections increase the last number, and `1.0.0` denotes an accepted baseline. Each document records its version, date and substantive changes. The submitted file name and document history must agree.
 
 ## 5.2 Project Repository
 
@@ -101,6 +102,8 @@ Table 6.1 revises the proposed targets in Proposal Section 3.8 to meet the SE499
 | Delivery preparation: remaining fixes, traceability, build, scripts, guide and final presentation | 06-02-2027 | 26-02-2027 | 21 days | S1, AD |
 
 The implementation window is short for the proposed five-feature scope, especially AI integration. S1 will prioritize a complete, testable expense and budget workflow, then integrate the scoped AI report within the same approved requirements. The seven-day formal testing window also requires test cases and data to be prepared during the preceding phases. Any reduction or deferral of a baseline feature requires a documented change reviewed with AD.
+
+
 
 
 
